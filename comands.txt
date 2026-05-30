@@ -1,0 +1,7 @@
+WORD learning
+WORD_IN_DOC learning doc1.txt
+DOC doc1.txt
+WORD data
+WORD_IN_DOC data doc2.txt
+DOC doc2.txt
+QUERY machine learning
